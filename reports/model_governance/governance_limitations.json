@@ -1,0 +1,18 @@
+{
+    "dataset": "Historical Home Credit competition dataset. Not a representative sample of all potential borrowers.",
+    "protected_attributes": [
+        "CODE_GENDER",
+        "AGE_GROUP"
+    ],
+    "decision_policy": "Illustrative approval threshold of 5% and decline threshold of 20%.",
+    "classification_definition": "High-risk classification means calibrated PD > 20%.",
+    "approval_ratio": "Approval-rate ratio is a screening diagnostic. It is not a legal compliance determination.",
+    "eighty_percent_rule": "The 80% comparison is a heuristic only, not a universal legal standard or proof of discrimination.",
+    "limitations": [
+        "Historical outcomes may reflect selection effects.",
+        "Group-level differences do not establish causation.",
+        "Small groups may produce unstable estimates.",
+        "Age and gender can have proxy effects through other features.",
+        "This audit does not establish legal or regulatory compliance."
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "model": "Tuned LightGBM with isotonic calibration",
+    "pd_source": "PD_ISOTONIC",
+    "approve_max_pd": 0.05,
+    "manual_review_max_pd": 0.2,
+    "decline_condition": "Calibrated PD > 0.2",
+    "lgd_assumption": 0.45,
+    "ead_proxy": "AMT_CREDIT",
+    "ecl_formula": "PD * LGD * EAD",
+    "ead_limitation": "AMT_CREDIT is a simplified exposure proxy, not a validated exposure-at-default estimate.",
+    "policy_limitation": "Decision thresholds are illustrative and not validated lending policy."
+}

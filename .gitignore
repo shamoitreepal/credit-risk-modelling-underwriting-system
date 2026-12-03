@@ -1,0 +1,83 @@
+
+# ==============================
+# PYTHON
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ==============================
+# JUPYTER
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# DATA
+# ==============================
+data/raw/
+data/interim/
+data/processed/
+data/external/
+
+# ==============================
+# MODEL ARTIFACTS
+# ==============================
+models/
+*.pkl
+*.pickle
+*.joblib
+*.model
+
+# ==============================
+# ENVIRONMENT AND SECRETS
+# ==============================
+.env
+.env.*
+!.env.example
+
+.streamlit/secrets.toml
+
+# ==============================
+# TEMPORARY FILES
+# ==============================
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# ==============================
+# EDITORS
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# CACHE
+# ==============================
+.streamlit/cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Large applicant-level and intermediate reports
+reports/underwriting/applicant_reason_codes.csv
+reports/installments_applicant_preview.csv
+reports/pos_applicant_preview.csv
+reports/underwriting/underwriting_decisions.csv
+reports/numeric_correlation_matrix.csv
+reports/shap_explainability/individual_applicant_explanations.
+
+# Temporary local testing scripts
+test.py
+test_api.py
+test_gemini.py
+test_gemini_explainer.py
+
+reports/shap_explainability/individual_applicant_explanations.csv
